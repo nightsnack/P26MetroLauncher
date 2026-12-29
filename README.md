@@ -1,33 +1,65 @@
 # P26 Metro Launcher
 
-[English](README.en.md) · [下载 0.14.9](https://github.com/nightsnack/P26MetroLauncher/releases/tag/v0.14.9)
+[English](README.en.md) · [下载 0.15.0](https://github.com/nightsnack/P26MetroLauncher/releases/tag/v0.15.0)
 
-为 ZINWA P26 方屏设计的磁贴桌面。左滑打开应用列表，右滑看新闻，再右滑进入正在播放。长按磁贴可调整尺寸、颜色和位置。
+为 ZINWA P26 方屏设计的磁贴桌面。左滑查看应用，右滑看新闻，再右滑进入正在播放。
 
-首次打开会显示 12 块透明磁贴和固定在右上角的箭头。默认壁纸是蓝色雨夜加油站的方形裁剪版，随滚动轻微移动。可换成自己的照片。覆盖安装保留原有布局。
+<p align="center"><img src="previews/live.gif" width="480" alt="透明磁贴上的时钟、天气预报与消息翻转"></p>
 
-| 简体中文 | 繁體中文 | 英文 |
-|---|---|---|
-| ![简体中文](screenshots/start.png) | ![繁體中文](screenshots/traditional.png) | ![英文](screenshots/home.png) |
+新安装默认透过磁贴显示竖版「雨夜加油站」。右上角箭头固定在屏幕上，点一下就能打开应用列表。
 
-| 引导 | 底部磁贴 | 长按编辑 |
-|---|---|---|
-| ![引导](screenshots/welcome.png) | ![底部磁贴](screenshots/lower.png) | ![长按编辑](screenshots/editing.png) |
+## 操作演示
 
-| 磁贴外观 | 应用列表 | 字母索引 |
-|---|---|---|
-| ![磁贴外观](screenshots/custom.png) | ![应用列表](screenshots/apps2.png) | ![字母索引](screenshots/alphabet.png) |
+点击展开 1440 × 1440 实机动图。消息、联系人和通话记录均为虚构，天气为示例数据。
 
-| 设置 | 语言 | 新闻 |
-|---|---|---|
-| ![设置](screenshots/tw-settings.png) | ![语言](screenshots/lang-tw.png) | ![新闻](screenshots/news.png) |
+<details>
+<summary>从五张内置壁纸里挑选背景</summary>
 
-## 安装和恢复
+<p align="center"><img src="previews/walls.gif" width="420" alt="从五张内置壁纸里挑选背景"></p>
 
-下载 APK，安装后在系统默认应用中选择 P26 Metro。需要迁移时，先在桌面设置中手动备份，再在目标设备恢复。小组件可能需要重新绑定。
+</details>
 
-截图来自 P26 独立安装测试，未授权通知读取。[正在播放页面](screenshots/playing.png)会说明授权用途。繁体译文由简体转换并做了部分校对，部分内容仍显示英文。
+<details>
+<summary>调整磁贴尺寸、背景色和透明度</summary>
 
-仅在 P26 实测。沿用本地调试签名。 Android 8.0+ · `org.zinwa.p26.metro` · 166
+<p align="center"><img src="previews/custom.gif" width="420" alt="调整磁贴尺寸、背景色和透明度"></p>
+
+</details>
+
+<details>
+<summary>长按磁贴，展开编辑菜单</summary>
+
+<p align="center"><img src="previews/menus.gif" width="420" alt="长按磁贴，展开编辑菜单"></p>
+
+</details>
+
+<details>
+<summary>长按应用，查看快捷操作</summary>
+
+<p align="center"><img src="previews/edit.gif" width="420" alt="长按应用，查看快捷操作"></p>
+
+</details>
+
+<details>
+<summary>浏览桌面设置和主题色</summary>
+
+<p align="center"><img src="previews/settings.gif" width="420" alt="浏览桌面设置和主题色"></p>
+
+</details>
+
+<details>
+<summary>查看短信和通话记录</summary>
+
+<p align="center"><img src="previews/inbox.gif" width="420" alt="查看短信和通话记录"></p>
+
+</details>
+
+## 安装与升级
+
+下载 APK 并安装，在系统默认应用中将主屏幕设为 P26 Metro。已有用户可直接覆盖升级，保留现有布局。在「外观与主题 → 桌面背景」中可选择内置壁纸或自己的照片。
+
+支持英文、简体中文和繁体中文。部分文字仍显示英文。换机时可手动备份并恢复布局，小组件可能需要重新绑定。
+
+仅在 P26 实测。沿用本地调试签名。 Android 8.0+ · `org.zinwa.p26.metro` · 167
 
 - 本仓库仅用于个人归档，未上传源码、密钥或桌面备份。基于 [MetroWin Launcher](https://github.com/developerkenshi-coder/MetroWinLauncher) 修改，保留 [GPLv3 或更高版本](LICENSE) 和[第三方声明](THIRD_PARTY_NOTICES.md)。交互参考 MetroV。个人包包含 Whicons 素材，请勿直接对外分发。
